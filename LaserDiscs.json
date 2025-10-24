@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "filmName": "Tokio Drift",
+    "rotationType": "CAV",
+    "region": "Japon",
+    "lengthMinutes": 100,
+    "videoFormat": "PAL"
+  },{
+    "id": 2,
+    "filmName": "Como entrenar a tu dragon",
+    "rotationType": "CLV",
+    "region": "España",
+    "lengthMinutes": 140,
+    "videoFormat": "NTSC"
+  }
+]
